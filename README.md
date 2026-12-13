@@ -9,7 +9,7 @@ JavaScript
 Node.js
 რა ვისწავლე და გამოვიყენე?
 let და const- ცვლადების შექმნა.
-String, Number, Boolean — მონაცემთა ტიპები.
+String, Number, Boolean- მონაცემთა ტიპები.
 console.log()- ინფორმაციის კონსოლში გამოტანა.
 typeof- მონაცემთა ტიპის შემოწმება.
 Template literals- ტექსტში ცვლადების გამოყენება.
